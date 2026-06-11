@@ -1,0 +1,17 @@
+# Ignore IDE files
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+
+# Ignore Environment variables everywhere
+.env
+.env.*
+!.env.example
+
+# Ignore Node modules everywhere
+node_modules/

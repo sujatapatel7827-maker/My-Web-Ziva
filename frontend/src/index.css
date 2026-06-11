@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+@import "tailwindcss";
+
+/* 
+  SAFELIST FOR DYNAMIC CLASSSES:
+  border-cyan-500 border-purple-500 border-emerald-500 border-orange-500
+  text-cyan-400 text-purple-400 text-emerald-400 text-orange-400
+  bg-cyan-500 bg-purple-500 bg-emerald-500 bg-orange-500
+  shadow-cyan-500 shadow-purple-500 shadow-emerald-500 shadow-orange-500
+*/
+
+@theme {
+  --font-mono: "Share Tech Mono", monospace;
+
+  --color-primary: #3b82f6;
+  --color-secondary: #64748b;
+  --color-dark: #030712;
+  --color-light: #f8fafc;
+
+  --color-cyan-400: #22d3ee;
+  --color-cyan-500: #06b6d4;
+  --color-cyan-glow: #00f3ff;
+}
+
+:root {
+  font-family: var(--font-mono);
+}
+
+body {
+  background-color: var(--color-dark);
+  @apply text-cyan-glow overflow-hidden;
+  background-image:
+    linear-gradient(rgba(0, 243, 255, 0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 243, 255, 0.1) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Scrollbar hiding for that clean UI feel */
+::-webkit-scrollbar {
+  width: 0px;
+  background: transparent;
+}
+
+@keyframes scanline {
+  0% {
+    top: 0%;
+    opacity: 0.8;
+  }
+
+  50% {
+    top: 100%;
+    opacity: 0.8;
+  }
+
+  100% {
+    top: 0%;
+    opacity: 0.8;
+  }
+}
+
+.animate-scanline {
+  animation: scanline 4s linear infinite;
+}
